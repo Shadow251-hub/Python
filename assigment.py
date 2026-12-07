@@ -1,5 +1,6 @@
 #Topic :List
 
+
 #Create a list of 5 random numbers and print the list.
 Numbers=[5,2,4,6,9]
 print(Numbers)
@@ -27,6 +28,7 @@ print(Details)
 
 #Topic: Set
 
+
 #Create a set with values 1, 2, 3, 4, and 5.
 Set={1,2,3,4,5}
 print(Set)
@@ -40,6 +42,7 @@ Set.remove(3)
 print(Set)
 
 #Topic:Tuple
+
 
 #Create a tuple with values 1, 2, 3, and 4
 t=(1,2,3,4,5)
